@@ -17,7 +17,6 @@ using boost::multiprecision::cpp_int;
 using std::vector;
 using std::uint64_t;
 
-// --------- Добавь эти определения (вместо старого time_proc и burmester_desmedt) ----------
 struct BDStats {
     long long t_x_us = 0;      // время генерации секретов x
     long long t_z_us = 0;      // время вычисления публичных z = g^x
